@@ -20,10 +20,11 @@ apks=("$outputs"/apk/*/release/*.apk)
 
 # nullglob turns an unmatched pattern into nothing at all, so the loops below
 # would pass an empty build without a word. Verifying nothing has to be the
-# failure it is: that is the state a wrong path leaves this in
-[ ${#bundles[@]} -gt 0 ] || fail "no bundles under $outputs/bundle - nothing was verified"
+# failure it is: that is the state a wrong path leaves this in. This fork ships
+# no bundles, only the foss apk, so bundles are checked only when present.
 [ ${#apks[@]} -gt 0 ] || fail "no apks under $outputs/apk - nothing was verified"
 
+if [ ${#bundles[@]} -gt 0 ]; then
 for aab in "${bundles[@]}"; do
     # an aab is not an apk and apksigner cannot read one; a bundle carries the
     # jar signature the store expects, which does show up in the zip listing.
@@ -39,6 +40,7 @@ for aab in "${bundles[@]}"; do
     fi
     echo "signed: $aab"
 done
+fi
 
 # the apks take apksigner rather than the same grep: from minSdk 24 up agp leaves
 # v1 signing off, so there is no META-INF/*.RSA to find and the signature sits in

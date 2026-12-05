@@ -66,14 +66,14 @@ android {
             releasePro {
                 storeFile = file(releaseKeystore.get())
                 storePassword = releaseKeystorePassword.get()
-                keyAlias = "reader-pro"
+                keyAlias = "novnadocumentos"
                 keyPassword = releaseKeyPasswordPro.getOrElse(releaseKeystorePassword.get())
             }
 
             releaseLite {
                 storeFile = file(releaseKeystore.get())
                 storePassword = releaseKeystorePassword.get()
-                keyAlias = "reader"
+                keyAlias = "novnadocumentos"
                 keyPassword = releaseKeyPasswordLite.getOrElse(releaseKeystorePassword.get())
             }
         }

@@ -7,9 +7,8 @@ set -uo pipefail
 keystore="${1:-${ODR_KEYSTORE:-}}"
 store_password="${ODR_KEYSTORE_PASSWORD:-}"
 
-# the aliases the two flavors are signed with, as app/build.gradle names them
-pro_alias="reader-pro"
-lite_alias="reader"
+# the alias the release is signed with, as app/build.gradle names it
+release_alias="novnadocumentos"
 
 fail() {
     if [ -n "${GITHUB_ACTIONS:-}" ]; then
@@ -40,5 +39,4 @@ verify_key() {
     echo "usable: $alias"
 }
 
-verify_key "$pro_alias" "${ODR_KEY_PASSWORD_PRO:-}"
-verify_key "$lite_alias" "${ODR_KEY_PASSWORD_LITE:-}"
+verify_key "$release_alias" "${ODR_KEY_PASSWORD_LITE:-}"

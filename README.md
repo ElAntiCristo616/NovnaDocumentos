@@ -109,11 +109,10 @@ Secrets the workflow needs:
 
 | secret | contents |
 |---|---|
-| `ODR_KEYSTORE_BASE64` | `base64 -i google_play.keystore` |
+| `ODR_KEYSTORE_BASE64` | `base64 -i signing/novnadocumentos.keystore` |
 | `ODR_KEYSTORE_PASSWORD` | store password |
-| `ODR_KEY_PASSWORD_PRO` | key password for the `reader-pro` alias |
-| `ODR_KEY_PASSWORD_LITE` | key password for the `reader` alias |
-| `GOOGLE_PLAY_SERVICE_ACCOUNT` | the Play Console service account json, whole; base64 is accepted too |
+| `ODR_KEY_PASSWORD_PRO` | key password for the `novnadocumentos` alias (same as the store password: the PKCS12 keystore ignores a separate one) |
+| `ODR_KEY_PASSWORD_LITE` | key password for the `novnadocumentos` alias (same as the store password) |
 
 ### After the upload
 

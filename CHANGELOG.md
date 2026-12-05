@@ -17,6 +17,13 @@ section the body of the GitHub release, and refuses a version without one. `scri
 - While typing, the page scrolls along with the cursor.
 - PDFs no longer miss Cyrillic text or show overlapping words with some fonts.
 
+## 1.0.0
+
+- Novna Documentos: visor y editor de documentos basado en OpenDocument Reader.
+- Abre DOC, DOCX, XLS, XLSX, PPT, PPTX, ODT, ODS, ODP, ODG, PDF, TXT, MD, RTF, CSV
+  e imágenes, y edita texto, celdas, formato y marcas en PDF.
+- Sin anuncios, sin cuentas, sin conexión: todo se procesa en el teléfono.
+
 ## 4.26.0
 
 - Recent documents show an icon for their file type.
