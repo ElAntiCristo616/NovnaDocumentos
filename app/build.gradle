@@ -44,7 +44,7 @@ def appVersion = requestedVersion.isPresent()
 android {
     defaultConfig {
         // Published application ID; changing it breaks upgrades.
-        applicationId = "at.tomtasche.reader"
+        applicationId = "com.elanticristo616.novnadocumentos"
         minSdk = 26
         targetSdk = 36
 
@@ -55,7 +55,7 @@ android {
 
         // likewise an applicationId, for the test apk. never published, so it is only
         // pinned here to keep it from drifting with the namespace.
-        testApplicationId = "at.tomtasche.reader.test"
+        testApplicationId = "com.elanticristo616.novnadocumentos.test"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
@@ -97,8 +97,6 @@ android {
         // pro without the play in-app review sheet, so it links nothing proprietary:
         // the apk on the github release, and what f-droid builds
         foss {
-            applicationIdSuffix = ".foss"
-
             if (hasReleaseSigning) {
                 signingConfig = signingConfigs.releaseLite
             }
@@ -149,7 +147,7 @@ android {
         buildConfig = true
     }
     // Internal package for Kotlin, R, and BuildConfig; independent of applicationId.
-    namespace = 'app.opendocument.droid'
+    namespace = 'com.elanticristo616.novnadocumentos'
     // The app compiles no native code, but the core AAR ships libraries with debug info.
     // This NDK strips them and extracts their symbols. Without it, AGP only warns.
     ndkVersion = libs.versions.ndk.get()

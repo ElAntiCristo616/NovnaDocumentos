@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">이 파일을 열 수 없습니다</string>
-    <string name="dialog_broken_file">파일이 손상되었거나 저희 쪽에서 문제가 발생했을 수 있습니다. 파일에 이상이 없다고 생각되시면 support@opendocument.app으로 알려 주세요.</string>
+    <string name="dialog_broken_file">파일이 손상되었거나 저희 쪽에서 문제가 발생했을 수 있습니다.</string>
     <string name="dialog_network_denied_title">네트워크 액세스가 꺼져 있습니다</string>
     <string name="dialog_network_denied">이 앱은 기기 안에서만 이루어지는 연결을 통해 문서를 표시하므로 네트워크 권한이 필요합니다. 파일을 어디로도 보내지 않습니다. 앱 설정에서 네트워크를 켠 후 파일을 다시 여세요.</string>
     <string name="dialog_network_denied_settings">설정 열기</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">시트가 너무 커서 전체를 표시할 수 없습니다. 전체 %2$s행 중 처음 %1$s행, 전체 %4$s열 중 처음 %3$s열을 표시합니다.</string>
     <string name="toast_hint_unsupported_file">파일이 제대로 표시되지 않나요? 다른 앱에서 열어 보세요.</string>
     <string name="toast_error_save_nofile">저장할 위치를 선택하지 않았습니다.</string>
-    <string name="toast_error_save_failed">파일을 저장하지 못했습니다. support@opendocument.app으로 문의해 주세요.</string>
+    <string name="toast_error_save_failed">파일을 저장하지 못했습니다.</string>
     <string name="toast_error_out_of_memory">메모리가 부족합니다! 사진이 너무 많거나 파일이 너무 큽니다.</string>
     <string name="toast_error_password_protected">문서가 암호로 잠겨 있습니다.</string>
     <string name="toast_error_cannot_decrypt">이 문서는 이 앱에서 열 수 없는 방식으로 보호되어 있습니다. 다른 앱에서 열어 보세요.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">문서 공유</string>
     <string name="menu_edit">문서 편집</string>
     <string name="menu_privacy_options">광고 개인정보 설정</string>
-    <string name="house_ad_support_headline">OpenDocument Reader 후원하기</string>
+    <string name="house_ad_support_headline">Novna Documentos 후원하기</string>
     <string name="house_ad_support_headline_short">후원하기</string>
     <string name="house_ad_support_subline">Pro 구매 — 광고 완전 제거</string>
     <string name="house_ad_support_subline_wide">이 앱은 오픈 소스이며 광고로 운영됩니다. Pro에서는 광고가 사라집니다.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">저장</string>
     <string name="action_contact">문의</string>
     <string name="landing_intro_open_all">이 설정은 기본적으로 켜져 있어 \"삼성 내 파일\" 같은 앱에서 이 앱으로 문서를 열 수 있습니다. 설정을 끄면 이 앱이 지원하는 형식의 문서를 열 때만 이 앱이 목록에 나타납니다.</string>
-    <string name="landing_intro_view">OpenDocument Reader를 사용하면 어디서든 OpenDocument 형식(.odt, .ods, .odp, .odg) 문서를 볼 수 있습니다.</string>
-    <string name="landing_intro_search">OpenDocument Reader로 문서를 손쉽게 읽고 검색할 수 있습니다.</string>
+    <string name="landing_intro_view">Novna Documentos를 사용하면 어디서든 OpenDocument 형식(.odt, .ods, .odp, .odg) 문서를 볼 수 있습니다.</string>
+    <string name="landing_intro_search">Novna Documentos로 문서를 손쉽게 읽고 검색할 수 있습니다.</string>
     <string name="landing_intro_edit">중요한 발표를 앞두고 오타를 하나 발견했나요? 이제 수정도 할 수 있습니다!</string>
     <string name="landing_section_recent">최근 문서</string>
     <string name="landing_section_intro">할 수 있는 일</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">굵게, 기울임꼴, 색상, 글자 크기, 맞춤, 수식, 행 및 열 삽입과 삭제는 Pro 기능입니다. 채우기는 무료입니다.</string>
     <string name="pro_offer_markup">PDF의 밑줄, 취소선, 그리기는 Pro 기능입니다. 강조 표시는 무료입니다.</string>
     <string name="not_now">나중에</string>
-    <string name="pass_title">OpenDocument Reader 후원하기</string>
-    <string name="pass_why">OpenDocument Reader는 작은 팀이 만듭니다. 이 앱은 사용자를 추적하지 않지만, 무료 버전의 광고는 추적할 수 있습니다. 구매하시면 광고가 사라지고, 업데이트와 새 기능 개발에 도움이 됩니다.</string>
+    <string name="pass_title">Novna Documentos 후원하기</string>
+    <string name="pass_why">Novna Documentos는 작은 팀이 만듭니다. 이 앱은 사용자를 추적하지 않지만, 무료 버전의 광고는 추적할 수 있습니다. 구매하시면 광고가 사라지고, 업데이트와 새 기능 개발에 도움이 됩니다.</string>
     <string name="pass_buy">연 %1$s에 구독</string>
     <string name="pass_buy_no_price">구독</string>
     <string name="pass_terms">1년 동안 광고 없이 모든 Pro 기능을 사용할 수 있습니다. 매년 자동으로 갱신됩니다. Google Play에서 언제든지 취소할 수 있습니다.</string>

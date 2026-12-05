@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">Nie można otworzyć tego pliku</string>
-    <string name="dialog_broken_file">Plik może być uszkodzony lub coś poszło nie tak po naszej stronie. Jeśli uważasz, że plik jest w porządku, napisz do nas na support@opendocument.app</string>
+    <string name="dialog_broken_file">Plik może być uszkodzony lub coś poszło nie tak po naszej stronie.</string>
     <string name="dialog_network_denied_title">Dostęp do sieci jest wyłączony</string>
     <string name="dialog_network_denied">Ta aplikacja wyświetla dokumenty przez połączenie, które nie opuszcza urządzenia, dlatego potrzebuje uprawnienia Sieć. Nie wysyła nigdzie twoich plików. Włącz uprawnienie Sieć w ustawieniach aplikacji, a potem ponownie otwórz plik.</string>
     <string name="dialog_network_denied_settings">Otwórz ustawienia</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">Ten arkusz jest za duży, aby wyświetlić go w całości. Wyświetlane są pierwsze wiersze: %1$s z %2$s, i pierwsze kolumny: %3$s z %4$s.</string>
     <string name="toast_hint_unsupported_file">Nie podoba ci się sposób wyświetlania pliku? Otwórz go w innej aplikacji.</string>
     <string name="toast_error_save_nofile">Nie wybrano miejsca zapisu pliku.</string>
-    <string name="toast_error_save_failed">Nie udało się zapisać pliku. Skontaktuj się z support@opendocument.app</string>
+    <string name="toast_error_save_failed">Nie udało się zapisać pliku.</string>
     <string name="toast_error_out_of_memory">Brak pamięci urządzenia! Za dużo obrazów lub plik jest za duży.</string>
     <string name="toast_error_password_protected">Ten dokument jest chroniony hasłem</string>
     <string name="toast_error_cannot_decrypt">Ten dokument jest zabezpieczony w sposób, którego ta aplikacja nie potrafi otworzyć. Spróbuj otworzyć go w innej aplikacji.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">Udostępnij dokument</string>
     <string name="menu_edit">Edytuj dokument</string>
     <string name="menu_privacy_options">Ustawienia prywatności reklam</string>
-    <string name="house_ad_support_headline">Wesprzyj OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Wesprzyj Novna Documentos</string>
     <string name="house_ad_support_headline_short">Wesprzyj nas</string>
     <string name="house_ad_support_subline">Kup Pro — bez reklam, na zawsze</string>
     <string name="house_ad_support_subline_wide">To otwarte oprogramowanie utrzymywane z reklam. Wersja Pro usuwa reklamę.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">Zapisz</string>
     <string name="action_contact">Kontakt</string>
     <string name="landing_intro_open_all">Ta opcja jest domyślnie włączona, aby aplikacje takie jak „Moje pliki” Samsunga mogły otwierać tu dokumenty. Po jej wyłączeniu ta aplikacja będzie proponować otwieranie tylko obsługiwanych typów dokumentów.</string>
-    <string name="landing_intro_view">Dzięki czytnikowi OpenDocument Reader możesz w dowolnym miejscu wyświetlać dokumenty zapisane w formacie OpenDocument (.odt, .ods, .odp i .odg).</string>
-    <string name="landing_intro_search">W OpenDocument Reader możesz czytać i błyskawicznie przeszukiwać swoje dokumenty.</string>
+    <string name="landing_intro_view">Dzięki czytnikowi Novna Documentos możesz w dowolnym miejscu wyświetlać dokumenty zapisane w formacie OpenDocument (.odt, .ods, .odp i .odg).</string>
+    <string name="landing_intro_search">W Novna Documentos możesz czytać i błyskawicznie przeszukiwać swoje dokumenty.</string>
     <string name="landing_intro_edit">Została jeszcze jedna literówka do poprawienia przed ważną prezentacją? Teraz możesz też wprowadzać zmiany!</string>
     <string name="landing_section_recent">Ostatnie</string>
     <string name="landing_section_intro">Co możesz zrobić</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">Pogrubienie, kursywa, kolory, rozmiar tekstu, wyrównanie, formuły oraz wstawianie i usuwanie wierszy i kolumn to funkcje Pro. Wypełnienie jest bezpłatne.</string>
     <string name="pro_offer_markup">Podkreślenie, przekreślenie i rysowanie w pliku PDF to funkcje Pro. Wyróżnianie jest bezpłatne.</string>
     <string name="not_now">Nie teraz</string>
-    <string name="pass_title">Wesprzyj OpenDocument Reader</string>
-    <string name="pass_why">OpenDocument Reader tworzy mały zespół. Aplikacja cię nie śledzi, ale reklamy w bezpłatnej wersji mogą to robić. Twój zakup usuwa reklamy i finansuje aktualizacje oraz nowe funkcje.</string>
+    <string name="pass_title">Wesprzyj Novna Documentos</string>
+    <string name="pass_why">Novna Documentos tworzy mały zespół. Aplikacja cię nie śledzi, ale reklamy w bezpłatnej wersji mogą to robić. Twój zakup usuwa reklamy i finansuje aktualizacje oraz nowe funkcje.</string>
     <string name="pass_buy">Subskrybuj za %1$s rocznie</string>
     <string name="pass_buy_no_price">Subskrybuj</string>
     <string name="pass_terms">Bez reklam i ze wszystkimi funkcjami Pro przez 1 rok. Subskrypcja odnawia się co roku. Możesz ją anulować w dowolnej chwili w Google Play.</string>

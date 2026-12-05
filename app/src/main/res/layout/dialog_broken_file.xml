@@ -32,15 +32,6 @@
         android:orientation="horizontal">
 
         <Button
-            android:id="@+id/dialog_broken_file_contact"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:defaultFocusHighlightEnabled="false"
-            android:text="@string/action_contact"
-            android:textColor="?attr/colorPrimary" />
-
-        <Button
             android:id="@+id/dialog_broken_file_ok"
             style="?android:attr/borderlessButtonStyle"
             android:layout_width="wrap_content"

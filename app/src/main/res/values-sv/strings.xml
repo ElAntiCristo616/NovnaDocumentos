@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">Det gick inte att öppna filen</string>
-    <string name="dialog_broken_file">Filen kan vara skadad, eller så gick något fel hos oss. Om du tror att det inte är något fel på filen, hör av dig till support@opendocument.app</string>
+    <string name="dialog_broken_file">Filen kan vara skadad, eller så gick något fel hos oss.</string>
     <string name="dialog_network_denied_title">Nätverksåtkomst är avstängd</string>
     <string name="dialog_network_denied">Appen visar dokument via en anslutning som stannar på enheten, så den behöver behörigheten Nätverk. Den skickar inte dina filer någonstans. Aktivera Nätverk i appens inställningar och öppna sedan filen igen.</string>
     <string name="dialog_network_denied_settings">Öppna inställningarna</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">Bladet är för stort för att visas helt. De första %1$s av %2$s raderna och %3$s av %4$s kolumnerna visas.</string>
     <string name="toast_hint_unsupported_file">Inte nöjd med hur filen visas? Öppna den i en annan app i stället.</string>
     <string name="toast_error_save_nofile">Du har inte valt var filen ska sparas.</string>
-    <string name="toast_error_save_failed">Filen kunde inte sparas. Kontakta support@opendocument.app</string>
+    <string name="toast_error_save_failed">Filen kunde inte sparas.</string>
     <string name="toast_error_out_of_memory">Enheten har slut på minne! För många bilder, eller för stor fil.</string>
     <string name="toast_error_password_protected">Det här dokumentet är lösenordsskyddat</string>
     <string name="toast_error_cannot_decrypt">Dokumentet är skyddat på ett sätt som den här appen inte kan öppna. Prova att öppna det i en annan app.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">Dela dokumentet</string>
     <string name="menu_edit">Redigera dokumentet</string>
     <string name="menu_privacy_options">Integritetsinställningar för annonser</string>
-    <string name="house_ad_support_headline">Stöd OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Stöd Novna Documentos</string>
     <string name="house_ad_support_headline_short">Stöd oss</string>
     <string name="house_ad_support_subline">Skaffa Pro — aldrig några annonser</string>
     <string name="house_ad_support_subline_wide">Appen är öppen källkod och annonsfinansierad. Pro tar bort annonsen.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">Spara</string>
     <string name="action_contact">Kontakt</string>
     <string name="landing_intro_open_all">Det här är på som standard, så att appar som \"Samsung Mina filer\" kan öppna dokument här. Om du stänger av det erbjuder appen bara att öppna de dokumenttyper som den stöder.</string>
-    <string name="landing_intro_view">Med OpenDocument Reader kan du öppna dokument som är sparade i OpenDocument-format (.odt, .ods, .odp och .odg) var du än är.</string>
-    <string name="landing_intro_search">Med OpenDocument Reader läser du dina dokument och söker i dem på nolltid.</string>
+    <string name="landing_intro_view">Med Novna Documentos kan du öppna dokument som är sparade i OpenDocument-format (.odt, .ods, .odp och .odg) var du än är.</string>
+    <string name="landing_intro_search">Med Novna Documentos läser du dina dokument och söker i dem på nolltid.</string>
     <string name="landing_intro_edit">Hittade du ett sista stavfel inför den stora presentationen? Nu går det att ändra i dokumenten också!</string>
     <string name="landing_section_recent">Senaste</string>
     <string name="landing_section_intro">Det här kan du göra</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">Fet, kursiv, färger, textstorlek, justering, formler och att infoga eller ta bort rader och kolumner är Pro-funktioner. Fyllningen är gratis.</string>
     <string name="pro_offer_markup">Understrykning, genomstrykning och att rita på en PDF är Pro-funktioner. Överstrykningspennan är gratis.</string>
     <string name="not_now">Inte nu</string>
-    <string name="pass_title">Stöd OpenDocument Reader</string>
-    <string name="pass_why">Ett litet team gör OpenDocument Reader. Appen spårar dig inte, men annonserna i gratisversionen kan göra det. Ditt köp tar bort annonserna och betalar för uppdateringar och nya funktioner.</string>
+    <string name="pass_title">Stöd Novna Documentos</string>
+    <string name="pass_why">Ett litet team gör Novna Documentos. Appen spårar dig inte, men annonserna i gratisversionen kan göra det. Ditt köp tar bort annonserna och betalar för uppdateringar och nya funktioner.</string>
     <string name="pass_buy">Prenumerera för %1$s per år</string>
     <string name="pass_buy_no_price">Prenumerera</string>
     <string name="pass_terms">Inga annonser och alla Pro-funktioner i 1 år. Förnyas varje år. Avsluta när som helst i Google Play.</string>

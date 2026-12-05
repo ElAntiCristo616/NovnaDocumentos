@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">このファイルを開けませんでした</string>
-    <string name="dialog_broken_file">ファイルが破損しているか、こちら側で問題が起きた可能性があります。ファイルに問題がないと思われる場合は support@opendocument.app までお知らせください</string>
+    <string name="dialog_broken_file">ファイルが破損しているか、こちら側で問題が起きた可能性があります。</string>
     <string name="dialog_network_denied_title">ネットワークへのアクセスがオフになっています</string>
     <string name="dialog_network_denied">このアプリは、デバイス内だけで完結する接続を使ってドキュメントを表示するため、「ネットワーク」の権限が必要です。ファイルがどこかに送信されることはありません。アプリの設定で「ネットワーク」をオンにしてから、もう一度ファイルを開いてください。</string>
     <string name="dialog_network_denied_settings">設定を開く</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">このシートは大きすぎるため、すべてを表示できません。%2$s 行のうち最初の %1$s 行と、%4$s 列のうち最初の %3$s 列を表示しています。</string>
     <string name="toast_hint_unsupported_file">ファイルの表示がおかしいですか？ 別のアプリで開いてみてください。</string>
     <string name="toast_error_save_nofile">保存先が選択されていません。</string>
-    <string name="toast_error_save_failed">ファイルを保存できませんでした。support@opendocument.app にお問い合わせください</string>
+    <string name="toast_error_save_failed">ファイルを保存できませんでした。</string>
     <string name="toast_error_out_of_memory">デバイスのメモリが足りません！ 画像が多すぎるか、ファイルが大きすぎます。</string>
     <string name="toast_error_password_protected">このドキュメントはパスワードで保護されています</string>
     <string name="toast_error_cannot_decrypt">このドキュメントは、このアプリでは開けない方法で保護されています。別のアプリで開いてみてください。</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">ドキュメントを共有</string>
     <string name="menu_edit">ドキュメントを編集</string>
     <string name="menu_privacy_options">広告のプライバシー設定</string>
-    <string name="house_ad_support_headline">OpenDocument Reader を応援する</string>
+    <string name="house_ad_support_headline">Novna Documentos を応援する</string>
     <string name="house_ad_support_headline_short">応援する</string>
     <string name="house_ad_support_subline">Pro なら広告は一切なし</string>
     <string name="house_ad_support_subline_wide">このアプリはオープンソースで、広告に支えられています。Pro なら広告が消えます。</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">保存</string>
     <string name="action_contact">お問い合わせ</string>
     <string name="landing_intro_open_all">この設定は初期状態でオンになっているため、Samsung の「マイファイル」などのアプリからドキュメントをここで開けます。オフにすると、このアプリは対応している種類のドキュメントのときだけ、開くアプリの候補に表示されます。</string>
-    <string name="landing_intro_view">OpenDocument Reader なら、OpenDocument 形式（.odt、.ods、.odp、.odg）のドキュメントを、どこにいても表示できます。</string>
-    <string name="landing_intro_search">OpenDocument Reader なら、ドキュメントを読むのも、中を検索するのも簡単です。</string>
+    <string name="landing_intro_view">Novna Documentos なら、OpenDocument 形式（.odt、.ods、.odp、.odg）のドキュメントを、どこにいても表示できます。</string>
+    <string name="landing_intro_search">Novna Documentos なら、ドキュメントを読むのも、中を検索するのも簡単です。</string>
     <string name="landing_intro_edit">大事なプレゼンの直前に、最後の誤字を見つけてしまいましたか？ 編集にも対応しました！</string>
     <string name="landing_section_recent">最近使用したファイル</string>
     <string name="landing_section_intro">できること</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">太字、斜体、色、文字サイズ、配置、数式、行や列の挿入・削除は Pro の機能です。塗りつぶしは無料で使えます。</string>
     <string name="pro_offer_markup">PDF への下線、取り消し線、描画は Pro の機能です。ハイライトは無料で使えます。</string>
     <string name="not_now">今はしない</string>
-    <string name="pass_title">OpenDocument Reader を応援する</string>
-    <string name="pass_why">OpenDocument Reader は小さなチームが作っています。このアプリがあなたを追跡することはありませんが、無料版の広告は追跡する可能性があります。ご購入いただくと広告が消え、アップデートや新機能の開発を支えることができます。</string>
+    <string name="pass_title">Novna Documentos を応援する</string>
+    <string name="pass_why">Novna Documentos は小さなチームが作っています。このアプリがあなたを追跡することはありませんが、無料版の広告は追跡する可能性があります。ご購入いただくと広告が消え、アップデートや新機能の開発を支えることができます。</string>
     <string name="pass_buy">年額 %1$s で登録</string>
     <string name="pass_buy_no_price">登録する</string>
     <string name="pass_terms">1 年間、広告なしですべての Pro 機能を使えます。毎年自動で更新されます。Google Play でいつでも解約できます。</string>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">Soubor se nepodařilo otevřít</string>
-    <string name="dialog_broken_file">Soubor může být poškozený, nebo se něco pokazilo na naší straně. Pokud si myslíte, že je soubor v pořádku, napište nám na support@opendocument.app</string>
+    <string name="dialog_broken_file">Soubor může být poškozený, nebo se něco pokazilo na naší straně.</string>
     <string name="dialog_network_denied_title">Přístup k síti je vypnutý</string>
     <string name="dialog_network_denied">Tato aplikace zobrazuje dokumenty přes připojení, které zůstává ve vašem zařízení, a proto potřebuje oprávnění Síť. Vaše soubory nikam neodesílá. Zapněte oprávnění Síť v nastavení aplikace a pak soubor otevřete znovu.</string>
     <string name="dialog_network_denied_settings">Otevřít nastavení</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">List je příliš velký na to, aby se zobrazil celý. Zobrazuje se prvních %1$s z %2$s řádků a %3$s z %4$s sloupců.</string>
     <string name="toast_hint_unsupported_file">Nejste spokojeni s tím, jak se soubor zobrazuje? Otevřete jej raději v jiné aplikaci.</string>
     <string name="toast_error_save_nofile">Nebylo vybráno místo pro uložení souboru.</string>
-    <string name="toast_error_save_failed">Soubor se nepodařilo uložit. Kontaktujte prosím support@opendocument.app</string>
+    <string name="toast_error_save_failed">Soubor se nepodařilo uložit.</string>
     <string name="toast_error_out_of_memory">Nedostatek paměti v zařízení! Soubor je příliš velký, nebo obsahuje příliš mnoho obrázků.</string>
     <string name="toast_error_password_protected">Dokument je chráněn heslem</string>
     <string name="toast_error_cannot_decrypt">Tento dokument je chráněn způsobem, který tato aplikace neumí otevřít. Zkuste jej otevřít v jiné aplikaci.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">Sdílet dokument</string>
     <string name="menu_edit">Upravit dokument</string>
     <string name="menu_privacy_options">Nastavení soukromí u reklam</string>
-    <string name="house_ad_support_headline">Podpořte OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Podpořte Novna Documentos</string>
     <string name="house_ad_support_headline_short">Podpořte nás</string>
     <string name="house_ad_support_subline">Pořiďte si Pro — už žádné reklamy</string>
     <string name="house_ad_support_subline_wide">Aplikace je open source a živí ji reklama. Verze Pro reklamu odstraní.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">Uložit</string>
     <string name="action_contact">Kontakt</string>
     <string name="landing_intro_open_all">Ve výchozím nastavení je tato volba zapnutá, aby aplikace jako „Moje soubory“ od Samsungu mohly otevírat dokumenty v této aplikaci. Když ji vypnete, aplikace bude nabízet otevření jen těch typů dokumentů, které podporuje.</string>
-    <string name="landing_intro_view">OpenDocument Reader vám umožní prohlížet dokumenty uložené ve formátu OpenDocument (.odt, .ods, .odp a .odg), ať jste kdekoli.</string>
-    <string name="landing_intro_search">S aplikací OpenDocument Reader můžete své dokumenty číst a bleskově v nich vyhledávat.</string>
+    <string name="landing_intro_view">Novna Documentos vám umožní prohlížet dokumenty uložené ve formátu OpenDocument (.odt, .ods, .odp a .odg), ať jste kdekoli.</string>
+    <string name="landing_intro_search">S aplikací Novna Documentos můžete své dokumenty číst a bleskově v nich vyhledávat.</string>
     <string name="landing_intro_edit">Našli jste před velkou prezentací poslední překlep? Aplikace nyní podporuje i úpravy!</string>
     <string name="landing_section_recent">Nedávné</string>
     <string name="landing_section_intro">Co můžete dělat</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">Tučné písmo, kurzíva, barvy, velikost textu, zarovnání, vzorce a vkládání nebo odstraňování řádků a sloupců jsou funkce Pro. Výplň je zdarma.</string>
     <string name="pro_offer_markup">Podtržení, přeškrtnutí a kreslení v PDF jsou funkce Pro. Zvýrazňovač je zdarma.</string>
     <string name="not_now">Teď ne</string>
-    <string name="pass_title">Podpořte OpenDocument Reader</string>
-    <string name="pass_why">OpenDocument Reader vytváří malý tým. Aplikace vás nesleduje, ale reklamy v bezplatné verzi mohou. Váš nákup odstraní reklamy a zaplatí aktualizace a nové funkce.</string>
+    <string name="pass_title">Podpořte Novna Documentos</string>
+    <string name="pass_why">Novna Documentos vytváří malý tým. Aplikace vás nesleduje, ale reklamy v bezplatné verzi mohou. Váš nákup odstraní reklamy a zaplatí aktualizace a nové funkce.</string>
     <string name="pass_buy">Předplatit za %1$s ročně</string>
     <string name="pass_buy_no_price">Předplatit</string>
     <string name="pass_terms">Bez reklam a se všemi funkcemi Pro na 1 rok. Obnovuje se každý rok. Zrušit můžete kdykoli v Google Play.</string>

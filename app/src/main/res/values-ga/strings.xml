@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">Níorbh fhéidir an comhad seo a oscailt</string>
-    <string name="dialog_broken_file">B\'fhéidir go bhfuil an comhad damáistithe, nó gur chlis rud éigin orainne. Má cheapann tú go bhfuil an comhad ceart go leor, cuir scéala chugainn ag support@opendocument.app</string>
+    <string name="dialog_broken_file">B\'fhéidir go bhfuil an comhad damáistithe, nó gur chlis rud éigin orainne.</string>
     <string name="dialog_network_denied_title">Tá rochtain líonra múchta</string>
     <string name="dialog_network_denied">Taispeánann an aip seo cáipéisí trí cheangal a fhanann ar do ghléas, mar sin teastaíonn an cead Líonra uaithi. Ní sheolann sí do chuid comhad áit ar bith. Cuir Líonra ar siúl i socruithe na haipe, ansin oscail an comhad arís.</string>
     <string name="dialog_network_denied_settings">Oscail socruithe</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">Tá an bhileog seo rómhór le taispeáint ina hiomláine. Na chéad %1$s as %2$s ró agus %3$s as %4$s colún á dtaispeáint.</string>
     <string name="toast_hint_unsupported_file">Nach bhfuil tú sásta leis an gcaoi a dtaispeántar an comhad? Oscail in aip eile é ina ionad sin.</string>
     <string name="toast_error_save_nofile">Níor roghnaíodh áit ar bith leis an gcomhad a shábháil.</string>
-    <string name="toast_error_save_failed">Níorbh fhéidir an comhad a shábháil. Déan teagmháil le support@opendocument.app</string>
+    <string name="toast_error_save_failed">Níorbh fhéidir an comhad a shábháil.</string>
     <string name="toast_error_out_of_memory">Níl cuimhne fágtha sa ghléas! Tá an iomarca pictiúr ann, nó tá an comhad rómhór.</string>
     <string name="toast_error_password_protected">Tá an cháipéis seo cosanta le focal faire</string>
     <string name="toast_error_cannot_decrypt">Tá an cháipéis seo cosanta ar bhealach nach féidir leis an aip seo a oscailt. Bain triail as í a oscailt in aip eile.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">Comhroinn an cháipéis</string>
     <string name="menu_edit">Cuir an cháipéis in eagar</string>
     <string name="menu_privacy_options">Socruithe príobháideachta fógraí</string>
-    <string name="house_ad_support_headline">Tabhair tacaíocht d\'OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Tabhair tacaíocht d\'Novna Documentos</string>
     <string name="house_ad_support_headline_short">Tacaigh linn</string>
     <string name="house_ad_support_subline">Faigh Pro — gan fógraí go deo</string>
     <string name="house_ad_support_subline_wide">Is aip foinse oscailte í a mhaoinítear le fógraí. Cuireann Pro deireadh leis an bhfógra.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">Sábháil</string>
     <string name="action_contact">Teagmháil</string>
     <string name="landing_intro_open_all">Tá sé seo ar siúl de réir réamhshocraithe, ionas gur féidir le haipeanna ar nós \"Samsung My Files\" cáipéisí a oscailt anseo. Má mhúchann tú é, ní thairgeann an aip seo ach na cineálacha cáipéise a dtacaíonn sí leo a oscailt.</string>
-    <string name="landing_intro_view">Le hOpenDocument Reader, tá tú in ann breathnú ar cháipéisí atá i bhformáid OpenDocument (.odt, .ods, .odp, agus .odg) cibé áit a bhfuil tú.</string>
-    <string name="landing_intro_search">Le hOpenDocument Reader, is féidir leat do chuid cáipéisí a léamh agus a chuardach go héasca.</string>
+    <string name="landing_intro_view">Le hNovna Documentos, tá tú in ann breathnú ar cháipéisí atá i bhformáid OpenDocument (.odt, .ods, .odp, agus .odg) cibé áit a bhfuil tú.</string>
+    <string name="landing_intro_search">Le hNovna Documentos, is féidir leat do chuid cáipéisí a léamh agus a chuardach go héasca.</string>
     <string name="landing_intro_edit">Ar aimsigh tú aon bhotún amháin eile atá le ceartú sula ndéanann tú do chur i láthair? Anois is féidir athruithe a dhéanamh freisin!</string>
     <string name="landing_section_recent">Le déanaí</string>
     <string name="landing_section_intro">Na rudaí is féidir leat a dhéanamh</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">Is gnéithe Pro iad trom, iodálach, dathanna, méid an téacs, ailíniú, foirmlí, agus rónna agus colúin a ionsá nó a scriosadh. Tá an líonadh saor in aisce.</string>
     <string name="pro_offer_markup">Is gnéithe Pro iad líne faoi, líne tríd agus líníocht ar PDF. Tá an t-aibhsitheoir saor in aisce.</string>
     <string name="not_now">Ní anois</string>
-    <string name="pass_title">Tabhair tacaíocht d\'OpenDocument Reader</string>
-    <string name="pass_why">Is foireann bheag a dhéanann OpenDocument Reader. Ní rianaíonn an aip thú, ach is féidir leis na fógraí sa leagan saor in aisce é sin a dhéanamh. Cuireann do cheannach deireadh leis na fógraí agus íocann sé as nuashonruithe agus gnéithe nua.</string>
+    <string name="pass_title">Tabhair tacaíocht d\'Novna Documentos</string>
+    <string name="pass_why">Is foireann bheag a dhéanann Novna Documentos. Ní rianaíonn an aip thú, ach is féidir leis na fógraí sa leagan saor in aisce é sin a dhéanamh. Cuireann do cheannach deireadh leis na fógraí agus íocann sé as nuashonruithe agus gnéithe nua.</string>
     <string name="pass_buy">Liostáil ar %1$s in aghaidh na bliana</string>
     <string name="pass_buy_no_price">Liostáil</string>
     <string name="pass_terms">Gan fógraí agus gach gné Pro ar feadh bliana. Athnuaitear é gach bliain. Cealaigh am ar bith ar Google Play.</string>

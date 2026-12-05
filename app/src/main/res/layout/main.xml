@@ -10,7 +10,7 @@
          the edit mode's tools, driven by DocumentFragment. here rather than in the fragment so
          they sit right under the edit mode's bar, above the banner
     -->
-    <app.opendocument.droid.ui.widget.EditingTools
+    <com.elanticristo616.novnadocumentos.ui.widget.EditingTools
             android:id="@+id/editing_tools"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"

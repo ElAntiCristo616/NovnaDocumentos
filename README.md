@@ -1,29 +1,17 @@
-# OpenDocument Reader for Android ![](https://github.com/opendocument-app/OpenDocument.droid/actions/workflows/build_test.yml/badge.svg)
+# Novna Documentos for Android ![](https://github.com/ElAntiCristo616/NovnaDocumentos/actions/workflows/build_test.yml/badge.svg)
 
-The Android app of [OpenDocument.core](https://github.com/opendocument-app/OpenDocument.core).
-More at https://opendocument.app/.
+Visor y editor de documentos para Android: abre y edita OpenDocument, Microsoft Office,
+PDF y iWork. Sin anuncios, sin cuentas, sin conexión: todo se procesa en el teléfono.
 
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="80">](https://f-droid.org/packages/at.tomtasche.reader/)
-[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=at.tomtasche.reader)
-[<img src="assets/badge_obtainium.png"
-     alt="Get it on Obtainium"
-     height="80">](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22at.tomtasche.reader.foss%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2Fopendocument-app%2FOpenDocument.droid%22%2C%22author%22%3A%22opendocument-app%22%2C%22name%22%3A%22OpenDocument%20Reader%22%7D)
+Basado en [OpenDocument Reader](https://github.com/opendocument-app/OpenDocument.droid)
+(MPL-2.0), con el motor [OpenDocument.core](https://github.com/opendocument-app/OpenDocument.core).
+Paquete: `com.elanticristo616.novnadocumentos`.
 
-## Editions
+## Edición
 
-| edition | where | ads | edits |
-|---|---|---|---|
-| Lite | Play, free | yes | inside one paragraph, sheet cells, plain text, highlighter |
-| Pro | Play, paid | no | all of Lite, plus new and joined paragraphs, formatting, PDF marks |
-| Foss | F-Droid, GitHub release | no | the same as Pro |
-
-Every edition opens every format. Foss is `at.tomtasche.reader.foss`, a different app id, so it
-installs beside a Play install and does not update one. Each GitHub release carries one apk,
-`app-foss-release.apk`, which Obtainium tracks with no settings changed.
+Solo se publica una edición, basada en el sabor Foss del original: sin anuncios y con
+las ediciones completas (párrafos, celdas, formato y marcas en PDF). Cada release de
+GitHub lleva un apk, `app-foss-release.apk`.
 
 ## Building
 
@@ -54,11 +42,11 @@ Release variants build unsigned unless these are set, as gradle properties in
 
 No version number is checked in. The release run passes its `version` input to gradle as
 `-Podr.version`, and `app/build.gradle` derives `versionName` and `versionCode` from it:
-`v4.8.0` becomes `4.8.0` and `40800`. All three parts are required, and each must be below
+`v1.0.0` becomes `1.0.0` and `10000`. All three parts are required, and each must be below
 100. Builds with no version are `0.0.0`. To build a real one locally:
 
 ```sh
-./gradlew assembleProRelease -Podr.version=v4.8.0
+./gradlew assembleFossRelease -Podr.version=v1.0.0
 ```
 
 ## Translations

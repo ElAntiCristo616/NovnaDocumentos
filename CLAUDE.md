@@ -49,10 +49,11 @@ Analytics and crash reporting only log locally.
 
 Lite sells one auto-renewing yearly pass (`Entitlement.PASS_PRODUCT`) that removes ads
 and unlocks Pro features. `MainActivity.offerPass` shows it with a link to Pro, also from
-the gate. Pro and Foss go to GitHub Sponsors; only Lite and Foss promote support.
-`BillingManager` asks Play at each launch. Old lifetime purchases give Pro; never revoke
-them. An ended pass takes effect at the next launch. `Features.advancedEditing` reads the
-entitlement, so a gain renders the open document again for the editing scope.
+the gate. This fork ships only the Foss-based build, which sells nothing: it has no pass,
+no sponsor page and no support entry points. `BillingManager` asks Play at each launch.
+Old lifetime purchases give Pro; never revoke them. An ended pass takes effect at the next
+launch. `Features.advancedEditing` reads the entitlement, so a gain renders the open
+document again for the editing scope.
 
 The app compiles no native code. Use the single `odr-core-android` AAR for matching
 Java bindings and JNI libraries. Keep bindings compatible with API 26.
@@ -61,11 +62,10 @@ The core AAR keeps debug info in its libraries. AGP strips them with the NDK tha
 
 ## Stable identities
 
-- Namespace: `app.opendocument.droid`.
-- Application IDs: `at.tomtasche.reader`, `.pro`, and `.foss`. Never rename them.
-- Keep historical `at.tomtasche.reader.*` activity aliases for launcher pins and defaults.
+- Namespace: `com.elanticristo616.novnadocumentos`.
+- Application ID: `com.elanticristo616.novnadocumentos`. Never rename it.
+- Keep the `com.elanticristo616.novnadocumentos.*` activity aliases for launcher pins and defaults.
 - FileProvider authorities and default preference filenames follow the application ID.
-- Foss installs beside Play editions; F-Droid strips its suffix for its existing listing.
 
 ## Formats and rendering
 

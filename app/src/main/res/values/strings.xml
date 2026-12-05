@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- the app's name, and not translated: OpenDocument is the format's own name, and
-         the play listing carries the same one untranslated in all fifteen storefronts -->
-    <string name="app_title" translatable="false">OpenDocument Reader</string>
+    <!-- the app's name, not translated -->
+    <string name="app_title" translatable="false">Novna Documentos</string>
 
     <string name="dialog_broken_file_title">Couldn\'t open this file</string>
-    <string name="dialog_broken_file">The file may be damaged, or something went wrong on our side. If you think the file is fine, tell us at support@opendocument.app</string>
+    <string name="dialog_broken_file">The file may be damaged, or something went wrong on our side.</string>
     <string name="dialog_network_denied_title">Network access is off</string>
     <string name="dialog_network_denied">This app shows documents through a connection that stays on your device, so it needs the Network permission. It does not send your files anywhere. Turn on Network in the app\'s settings, then open the file again.</string>
     <string name="dialog_network_denied_settings">Open settings</string>
@@ -17,7 +16,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">This sheet is too big to show in full. Showing the first %1$s of %2$s rows and %3$s of %4$s columns.</string>
     <string name="toast_hint_unsupported_file">Not happy with how the file is displayed? Open it in another app instead.</string>
     <string name="toast_error_save_nofile">No place to save the file to chosen.</string>
-    <string name="toast_error_save_failed">File could not be saved. Please contact support@opendocument.app</string>
+    <string name="toast_error_save_failed">File could not be saved.</string>
     <string name="toast_error_out_of_memory">Device out of memory! Too many pictures, or file too big.</string>
     <string name="toast_error_password_protected">This document is password-protected</string>
     <!-- an encryption that odrcore cannot decrypt: no password field, so say why there is none -->
@@ -32,7 +31,7 @@
 
     <!-- the house ad, shown when a request does not fill. three angles at the same offer;
          the short headlines are what a narrow phone gets once the rest drops out -->
-    <string name="house_ad_support_headline">Support OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Support Novna Documentos</string>
     <string name="house_ad_support_headline_short">Support us</string>
     <string name="house_ad_support_subline">Get Pro — no ads, ever</string>
     <string name="house_ad_support_subline_wide">It is open source and ad-supported. Pro drops the advertisement.</string>
@@ -69,8 +68,8 @@
     <string name="action_edit_save">Save</string>
     <string name="action_contact">Contact</string>
     <string name="landing_intro_open_all">This is on by default, so that apps like \"Samsung My Files\" can open documents here. Turn it off and this app offers to open only the document types that it supports.</string>
-    <string name="landing_intro_view">OpenDocument Reader allows you to view documents that are stored in OpenDocument format (.odt, .ods, .odp and .odg) wherever you are.</string>
-    <string name="landing_intro_search">With OpenDocument Reader you can read and search through your documents in a breeze.</string>
+    <string name="landing_intro_view">Novna Documentos allows you to view documents that are stored in OpenDocument format (.odt, .ods, .odp and .odg) wherever you are.</string>
+    <string name="landing_intro_search">With Novna Documentos you can read and search through your documents in a breeze.</string>
     <string name="landing_intro_edit">Found one last typo left to fix ahead of your big presentation? It now supports modifications too!</string>
     <string name="landing_section_recent">Recent</string>
     <string name="landing_section_intro">What you can do</string>
@@ -100,7 +99,6 @@
     <string name="reopen_chooser_title">Open using another app installed on your device:</string>
 
     <!-- spelled out in the messages above too, where translators need it in context -->
-    <string name="support_email" translatable="false">support@opendocument.app</string>
 
     <!-- the edit mode: the bar on top, and the strip of tools under it -->
     <string name="menu_annotate">Mark up PDF</string>
@@ -161,8 +159,8 @@
     <!-- the free app's purchase sheet, from the gate above or from "Support the app". The
          pass is a subscription, and Play requires the renewal terms next to the offer. The
          button carries the price when Play gives one -->
-    <string name="pass_title">Support OpenDocument Reader</string>
-    <string name="pass_why">A small team makes OpenDocument Reader. The app does not track you, but the ads in the free version can. Your purchase removes the ads and pays for updates and new features.</string>
+    <string name="pass_title">Support Novna Documentos</string>
+    <string name="pass_why">A small team makes Novna Documentos. The app does not track you, but the ads in the free version can. Your purchase removes the ads and pays for updates and new features.</string>
     <string name="pass_buy">Subscribe for %1$s per year</string>
     <string name="pass_buy_no_price">Subscribe</string>
     <string name="pass_terms">No ads and all Pro features for 1 year. Renews every year. Cancel any time in Google Play.</string>

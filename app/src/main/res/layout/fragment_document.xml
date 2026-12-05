@@ -28,7 +28,7 @@
          over the document rather than beside it. nothing in here is clickable while the actions
          are folded up, so every touch that misses a button reaches the page below.
     -->
-    <app.opendocument.droid.ui.widget.DocumentActions
+    <com.elanticristo616.novnadocumentos.ui.widget.DocumentActions
             android:id="@+id/document_actions"
             android:layout_width="match_parent"
             android:layout_height="match_parent" />

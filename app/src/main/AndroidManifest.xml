@@ -51,7 +51,7 @@
         tools:replace="android:label">
 
         <!--
-             every component name below keeps its historical at.tomtasche.reader.* spelling:
+             the launcher entry and the catch-all aliases keep the component names below:
              the OS persists component names for pinned launcher icons and for "always open
              .odt with this app". See the package names section of CLAUDE.md.
         -->
@@ -62,7 +62,7 @@
              colours until the next launch.
         -->
         <activity
-            android:name="app.opendocument.droid.ui.activity.MainActivity"
+            android:name="com.elanticristo616.novnadocumentos.ui.activity.MainActivity"
             android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
             android:exported="true" />
 
@@ -71,11 +71,11 @@
              above, or the app would show two launcher icons.
         -->
         <activity-alias
-            android:name="at.tomtasche.reader.ui.activity.MainActivity"
+            android:name="com.elanticristo616.novnadocumentos.ui.activity.MainActivity"
             android:enabled="true"
             android:exported="true"
             android:label="@string/app_title"
-            android:targetActivity="app.opendocument.droid.ui.activity.MainActivity">
+            android:targetActivity="com.elanticristo616.novnadocumentos.ui.activity.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
@@ -84,11 +84,11 @@
         </activity-alias>
 
         <activity-alias
-            android:name="at.tomtasche.reader.ui.activity.MainActivity.CATCH_ALL"
+            android:name="com.elanticristo616.novnadocumentos.ui.activity.MainActivity.CATCH_ALL"
             android:enabled="true"
             android:exported="true"
             android:label="@string/app_title"
-            android:targetActivity="app.opendocument.droid.ui.activity.MainActivity"
+            android:targetActivity="com.elanticristo616.novnadocumentos.ui.activity.MainActivity"
             tools:ignore="AppLinkUrlError">
 
             <!-- necessary for Samsung "My Files" - https://stackoverflow.com/a/52624829/198996 -->
@@ -208,11 +208,11 @@
             </intent-filter>
         </activity-alias>
         <activity-alias
-            android:name="at.tomtasche.reader.ui.activity.MainActivity.STRICT_CATCH"
+            android:name="com.elanticristo616.novnadocumentos.ui.activity.MainActivity.STRICT_CATCH"
             android:enabled="false"
             android:exported="true"
             android:label="@string/app_title"
-            android:targetActivity="app.opendocument.droid.ui.activity.MainActivity"
+            android:targetActivity="com.elanticristo616.novnadocumentos.ui.activity.MainActivity"
             tools:ignore="AppLinkUrlError">
             <!--
                  what the app actually opens. The three filters below are generated from

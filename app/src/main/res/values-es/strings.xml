@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="dialog_broken_file_title">No se ha podido abrir este archivo</string>
-    <string name="dialog_broken_file">Puede que el archivo esté dañado o que algo haya fallado por nuestra parte. Si cree que el archivo está bien, escríbanos a support@opendocument.app</string>
+    <string name="dialog_broken_file">Puede que el archivo esté dañado o que algo haya fallado por nuestra parte.</string>
     <string name="dialog_network_denied_title">El acceso a la red está desactivado</string>
     <string name="dialog_network_denied">Esta aplicación muestra los documentos a través de una conexión que no sale de su dispositivo, por lo que necesita el permiso Red. No envía sus archivos a ningún sitio. Active Red en los ajustes de la aplicación y vuelva a abrir el archivo.</string>
     <string name="dialog_network_denied_settings">Abrir ajustes</string>
@@ -12,7 +12,7 @@
     <string name="toast_hint_sheet_cut_rows_and_columns">Esta hoja es demasiado grande para mostrarla completa. Se muestran las primeras %1$s de %2$s filas y %3$s de %4$s columnas.</string>
     <string name="toast_hint_unsupported_file">¿No le convence cómo se muestra el archivo? Ábralo mejor en otra aplicación.</string>
     <string name="toast_error_save_nofile">No se ha elegido ningún lugar donde guardar el archivo.</string>
-    <string name="toast_error_save_failed">No se ha podido guardar el archivo. Póngase en contacto con support@opendocument.app</string>
+    <string name="toast_error_save_failed">No se ha podido guardar el archivo.</string>
     <string name="toast_error_out_of_memory">¡El dispositivo se ha quedado sin memoria! Hay demasiadas imágenes o el archivo es demasiado grande.</string>
     <string name="toast_error_password_protected">Este documento está protegido con contraseña</string>
     <string name="toast_error_cannot_decrypt">Este documento está protegido de una forma que esta aplicación no puede abrir. Pruebe a abrirlo en otra aplicación.</string>
@@ -23,7 +23,7 @@
     <string name="menu_share">Compartir</string>
     <string name="menu_edit">Editar</string>
     <string name="menu_privacy_options">Privacidad de los anuncios</string>
-    <string name="house_ad_support_headline">Apoye a OpenDocument Reader</string>
+    <string name="house_ad_support_headline">Apoye a Novna Documentos</string>
     <string name="house_ad_support_headline_short">Apóyenos</string>
     <string name="house_ad_support_subline">Consiga Pro — nunca más anuncios</string>
     <string name="house_ad_support_subline_wide">Es de código abierto y se financia con anuncios. Pro los elimina.</string>
@@ -60,8 +60,8 @@
     <string name="action_edit_save">Guardar</string>
     <string name="action_contact">Contacto</string>
     <string name="landing_intro_open_all">Esta opción está activada de forma predeterminada para que aplicaciones como «Mis archivos» de Samsung puedan abrir documentos aquí. Si la desactiva, esta aplicación solo se ofrecerá para abrir los tipos de documento que admite.</string>
-    <string name="landing_intro_view">OpenDocument Reader le permite ver documentos almacenados en formato OpenDocument (.odt, .ods, .odp y .odg) dondequiera que se encuentre.</string>
-    <string name="landing_intro_search">Con OpenDocument Reader puede leer sus documentos y buscar en ellos en un abrir y cerrar de ojos.</string>
+    <string name="landing_intro_view">Novna Documentos le permite ver documentos almacenados en formato OpenDocument (.odt, .ods, .odp y .odg) dondequiera que se encuentre.</string>
+    <string name="landing_intro_search">Con Novna Documentos puede leer sus documentos y buscar en ellos en un abrir y cerrar de ojos.</string>
     <string name="landing_intro_edit">¿Ha encontrado una errata que tiene que corregir justo antes de su gran presentación? ¡Ahora también puede editarlos!</string>
     <string name="landing_section_recent">Recientes</string>
     <string name="landing_section_intro">Qué puede hacer</string>
@@ -130,8 +130,8 @@
     <string name="pro_offer_sheet">La negrita, la cursiva, los colores, el tamaño del texto, la alineación, las fórmulas y la inserción o eliminación de filas y columnas son funciones Pro. El relleno es gratuito.</string>
     <string name="pro_offer_markup">Subrayar, tachar y dibujar en un PDF son funciones Pro. El resaltador es gratuito.</string>
     <string name="not_now">Ahora no</string>
-    <string name="pass_title">Apoye a OpenDocument Reader</string>
-    <string name="pass_why">Un pequeño equipo crea OpenDocument Reader. La aplicación no le rastrea, pero los anuncios de la versión gratuita sí pueden hacerlo. Su compra elimina los anuncios y financia las actualizaciones y las nuevas funciones.</string>
+    <string name="pass_title">Apoye a Novna Documentos</string>
+    <string name="pass_why">Un pequeño equipo crea Novna Documentos. La aplicación no le rastrea, pero los anuncios de la versión gratuita sí pueden hacerlo. Su compra elimina los anuncios y financia las actualizaciones y las nuevas funciones.</string>
     <string name="pass_buy">Suscribirse por %1$s al año</string>
     <string name="pass_buy_no_price">Suscribirse</string>
     <string name="pass_terms">Sin anuncios y con todas las funciones Pro durante 1 año. Se renueva cada año. Cancele cuando quiera en Google Play.</string>
